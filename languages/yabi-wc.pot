@@ -1,0 +1,948 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Yabi for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-03 20:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.4.6; wp-5.5.3"
+
+#: content/information.php:321
+msgid "About the plugin"
+msgstr ""
+
+#: content/product-invoice-old.php:53 content/product-invoice.php:88
+#: content/product.php:200
+msgid "Address"
+msgstr ""
+
+#: content/dian.php:29 content/information.php:268
+msgid ""
+"After the DIAN has created the resolutions, please click on the \"Update\" "
+"button"
+msgstr ""
+
+#: content/product-invoice.php:174
+msgid "Also send a copy to the original email address"
+msgstr ""
+
+#: content/logs.php:40
+msgid "API error"
+msgstr ""
+
+#: content/product-invoice.php:186
+msgid ""
+"Are you sure you want to cancel this invoice? This action cannot be undone."
+msgstr ""
+
+#: content/cancel-invoice.php:111 content/dian.php:96
+msgid "Associates a prefix with an organizational unit on Yabi"
+msgstr ""
+
+#: content/information.php:52 content/settings.php:73
+msgid "Automatic"
+msgstr ""
+
+#: content/cancel-invoice.php:93 content/dian.php:78 content/settings.php:164
+msgid "Business Unit Uuid"
+msgstr ""
+
+#: content/product-invoice.php:195
+msgid "Cancel"
+msgstr ""
+
+#: content/admin.php:80 content/information.php:288 content/information.php:294
+#: content/product-invoice.php:185
+msgid "Cancel Invoice"
+msgstr ""
+
+#: content/product-invoice.php:145
+msgid "Cancel invoice"
+msgstr ""
+
+#: content/product-invoice.php:189
+msgid "Cancellation reason"
+msgstr ""
+
+#: content/information.php:33
+msgid "Cash"
+msgstr ""
+
+#: content/cancel-invoice.php:74 content/dian.php:59
+msgid "Check"
+msgstr ""
+
+#: content/cancel-invoice.php:66 content/dian.php:51
+msgid "Checking resolution prefixes in the Yabi system"
+msgstr ""
+
+#: content/product.php:207
+msgid "City"
+msgstr ""
+
+#: content/product-invoice-old.php:60
+msgid "City Code"
+msgstr ""
+
+#: content/information.php:92 content/information.php:128
+#: content/information.php:182
+msgid "Click in button \"Save\"."
+msgstr ""
+
+#: content/information.php:154
+msgid "Click on \"Business Units\"."
+msgstr ""
+
+#: content/information.php:158
+msgid ""
+"Click on a business unit, this displays the information of the business unit."
+msgstr ""
+
+#: content/information.php:234
+msgid "Click on the \"Save\" button to save the information of the fields"
+msgstr ""
+
+#: content/information.php:238
+msgid ""
+"Click on the button \"Save and generate\" for when you are sure to generate "
+"the invoice, after the invoice is generated you will not be able to edit the "
+"fields again."
+msgstr ""
+
+#: content/information.php:218
+msgid "Click on the order to open the details"
+msgstr ""
+
+#: content/information.php:210
+msgid "Click on WooCommerce orders"
+msgstr ""
+
+#: content/cancel-invoice.php:69 content/dian.php:54
+#: content/information.php:272 content/information.php:302
+msgid ""
+"Click the \"Check\" button to generate a table with the latest resolutions "
+"available in Yabi"
+msgstr ""
+
+#: content/settings.php:150
+msgid "Client"
+msgstr ""
+
+#: content/information.php:333
+msgid "Code QR"
+msgstr ""
+
+#: content/product-invoice.php:17 content/product.php:128
+msgid "Commercial Name"
+msgstr ""
+
+#: content/settings.php:157
+msgid "Company"
+msgstr ""
+
+#: content/product-invoice.php:196
+msgid "Confirm Cancellation"
+msgstr ""
+
+#: wc-yabi.php:119
+msgid "Connection error"
+msgstr ""
+
+#: content/information.php:174
+msgid "Copy and paste the personalized Token in the text field \"Token\"."
+msgstr ""
+
+#: content/information.php:162
+msgid "Copy the code of the business unit."
+msgstr ""
+
+#: content/information.php:178
+msgid "Copy the example URL client in the text field \"URL client\"."
+msgstr ""
+
+#: content/cancel-invoice.php:51
+msgid "Create"
+msgstr ""
+
+#: content/cancel-invoice.php:20
+msgid "Create a credit note in yabi.co"
+msgstr ""
+
+#: content/dian.php:23 content/information.php:264
+msgid ""
+"Create the resolution in the DIAN Muisca system and assign it in the DIAN "
+"\"Electronic Billing\" portal to Neia / Yabi.co."
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Create your electronic invoices of purchases made in woocommerce with Yabi"
+msgstr ""
+
+#: content/settings.php:49
+msgid "Credit"
+msgstr ""
+
+#: content/settings.php:54
+msgid "Credit days"
+msgstr ""
+
+#: content/settings.php:118
+msgid "Credit Note"
+msgstr ""
+
+#: content/settings.php:130
+msgid "Credit Note Number"
+msgstr ""
+
+#: content/settings.php:123
+msgid "Credit Note Prefix"
+msgstr ""
+
+#: content/logs.php:31
+msgid "Date (UTC)"
+msgstr ""
+
+#: content/settings.php:56
+msgid "Default: 30 days"
+msgstr ""
+
+#: content/information.php:230
+msgid ""
+"Depending on the type of person, you must complete the additional information"
+msgstr ""
+
+#: content/logs.php:79
+msgid "Diagnostic log pages"
+msgstr ""
+
+#: content/logs.php:18
+msgid "Diagnostic logs are kept for up to 15 days."
+msgstr ""
+
+#: content/admin.php:71 content/information.php:260
+msgid "DIAN"
+msgstr ""
+
+#: includes/transaction.php:1023
+msgid "DIAN prefix were created on Yabi.co"
+msgstr ""
+
+#: includes/transaction.php:1117
+msgid "DIAN resolutions were updated on Yabi.co"
+msgstr ""
+
+#: content/cancel-invoice.php:92 content/dian.php:77
+msgid "Document Type"
+msgstr ""
+
+#: includes/ajax.php:399
+msgid "Document type is not CREDIT_NOTE"
+msgstr ""
+
+#: includes/ajax.php:362
+msgid "Document type is not SALES_INVOICE"
+msgstr ""
+
+#: content/logs.php:36
+msgid "Duration"
+msgstr ""
+
+#: content/information.php:342
+msgid "Electronic invoicing for Colombia"
+msgstr ""
+
+#: content/admin.php:38
+msgid "Electronic invoicing integration for Colombia"
+msgstr ""
+
+#: content/product-invoice-old.php:39 content/product-invoice.php:74
+#: content/product-invoice.php:157 content/product.php:186
+msgid "Email"
+msgstr ""
+
+#: content/settings.php:112
+msgid "Email address to receive a copy of every generated invoice. Leave blank to disable."
+msgstr ""
+
+#: content/cancel-invoice.php:91 content/dian.php:76
+msgid "End Date"
+msgstr ""
+
+#: content/cancel-invoice.php:23 content/information.php:298
+msgid ""
+"Enter the prefix and numbering range for the credit note you want to create "
+"and click the \"Create\" button."
+msgstr ""
+
+#: content/information.php:150
+msgid "Enter the Yabi system"
+msgstr ""
+
+#: content/cancel-invoice.php:90 content/dian.php:75
+msgid "Environment"
+msgstr ""
+
+#: wc-yabi.php:115
+msgid "Error loading credit note"
+msgstr ""
+
+#: wc-yabi.php:113
+msgid "Error loading invoice"
+msgstr ""
+
+#: wc-yabi.php:111
+msgid "Error loading prefixes"
+msgstr ""
+
+#: wc-yabi.php:117
+msgid "Error saving settings"
+msgstr ""
+
+#: content/logs.php:33
+msgid "Event"
+msgstr ""
+
+#: content/information.php:84 content/information.php:120
+msgid ""
+"Fill the text field with the consecutive invoice. Example: if the "
+"consecutive number is 25, please fill the text field with 26."
+msgstr ""
+
+#: content/information.php:214
+msgid ""
+"Find the order in the completed state for which you want to generate an "
+"invoice"
+msgstr ""
+
+#: content/cancel-invoice.php:38
+msgid "From"
+msgstr ""
+
+#: content/information.php:56
+msgid "Generate invoices manually in order administration"
+msgstr ""
+
+#: content/information.php:52
+msgid ""
+"Generates automatic invoices, this depends on whether the data has been "
+"filled out correctly."
+msgstr ""
+
+#: content/information.php:76 content/information.php:112
+#: content/information.php:166 content/information.php:260
+#: content/information.php:294
+msgid "Go to"
+msgstr ""
+
+#: content/information.php:194
+msgid "How to generate an invoice?"
+msgstr ""
+
+#: content/logs.php:39
+msgid "HTTP status"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://datakun.com/"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://mireunion.com/yabi"
+msgstr ""
+
+#: content/information.php:43 content/settings.php:62
+msgid "I agree to modify the checkout"
+msgstr ""
+
+#: content/product-invoice-old.php:32 content/product-invoice.php:67
+#: content/product.php:178 includes/woo.php:72
+msgid "Identifier"
+msgstr ""
+
+#: includes/woo.php:83
+msgid "Identifier digit"
+msgstr ""
+
+#: includes/woo.php:112
+msgid "Identifier field must contain a positive number of at least 5 digits."
+msgstr ""
+
+#: includes/woo.php:104
+msgid "Identifier is a required Field!"
+msgstr ""
+
+#: content/information.php:202
+msgid "Important"
+msgstr ""
+
+#: content/settings.php:48
+msgid "In cash"
+msgstr ""
+
+#: content/information.php:37
+msgid "In Credit"
+msgstr ""
+
+#: content/admin.php:52
+msgid "Information"
+msgstr ""
+
+#: content/information.php:140
+msgid "Instructions for client"
+msgstr ""
+
+#: content/information.php:104
+msgid "Instructions for credit note"
+msgstr ""
+
+#: content/information.php:68
+msgid "Instructions for invoice"
+msgstr ""
+
+#: content/information.php:25
+msgid "Instructions for settings"
+msgstr ""
+
+#: includes/ajax.php:47
+msgid "Invalid tab"
+msgstr ""
+
+#: content/settings.php:86
+msgid "Invoice"
+msgstr ""
+
+#: includes/transaction.php:51
+msgid "Invoice cancelled successfully!"
+msgstr ""
+
+#: includes/transaction.php:373
+msgid "Invoice generated. Copy resend is in progress; check the email before retrying."
+msgstr ""
+
+#: content/settings.php:91
+msgid "Invoice Name"
+msgstr ""
+
+#: includes/ajax.php:122
+msgid "Invoice not found"
+msgstr ""
+
+#: content/product-invoice-old.php:88 content/product-invoice.php:128
+#: content/settings.php:98
+msgid "Invoice Number"
+msgstr ""
+
+#: includes/transaction.php:1461
+msgid "Invoice resent!"
+msgstr ""
+
+#: content/product-invoice-old.php:95 content/product-invoice.php:135
+msgid "Invoice Serial"
+msgstr ""
+
+#: content/information.php:48 content/settings.php:70
+msgid "Invoice type"
+msgstr ""
+
+#: includes/transaction.php:349
+msgid "Invoice was generated, but its copy could not be sent: %s"
+msgstr ""
+
+#: content/information.php:28
+msgid "Invoices can be defined in Cash or In Credit"
+msgstr ""
+
+#: content/product-invoice-old.php:20 content/product-invoice.php:44
+#: content/product.php:149
+msgid "Last Name"
+msgstr ""
+
+#: includes/woo.php:26
+msgid "Legal Entity"
+msgstr ""
+
+#: content/logs.php:32
+msgid "Level"
+msgstr ""
+
+#: wc-yabi.php:108 content/admin.php:90 content/settings.php:93
+#: content/settings.php:125
+msgid "Loading..."
+msgstr ""
+
+#: content/admin.php:59
+msgid "Logs"
+msgstr ""
+
+#: content/information.php:56 content/settings.php:72
+msgid "Manual"
+msgstr ""
+
+#. Author of the plugin
+msgid "Mex Avila"
+msgstr ""
+
+#: content/product-invoice-old.php:13 content/product-invoice.php:26
+#: content/product-invoice.php:150 content/product.php:135
+msgid "Name"
+msgstr ""
+
+#: includes/woo.php:25
+msgid "Natural Person"
+msgstr ""
+
+#: content/logs.php:88
+msgid "Next"
+msgstr ""
+
+#: content/settings.php:64
+msgid "No"
+msgstr ""
+
+#: wc-yabi.php:110
+msgid "No active prefixes"
+msgstr ""
+
+#: wc-yabi.php:114
+msgid "No credit note found"
+msgstr ""
+
+#: includes/ajax.php:404
+msgid "No credit notes found"
+msgstr ""
+
+#: includes/ajax.php:100
+msgid "No data to save"
+msgstr ""
+
+#: content/logs.php:25
+msgid "No diagnostic logs found."
+msgstr ""
+
+#: wc-yabi.php:112
+msgid "No invoice found"
+msgstr ""
+
+#: includes/ajax.php:367
+msgid "No invoices found"
+msgstr ""
+
+#: content/dian.php:28
+msgid "Note"
+msgstr ""
+
+#: content/product-invoice-old.php:81 content/product-invoice.php:119
+#: content/product.php:243
+msgid "Note Description"
+msgstr ""
+
+#: content/product-invoice-old.php:74 content/product-invoice.php:108
+#: content/product.php:236
+msgid "Note Name"
+msgstr ""
+
+#: content/cancel-invoice.php:34
+msgid "Numbering range"
+msgstr ""
+
+#: content/product-invoice-old.php:67 content/product-invoice.php:97
+#: content/product.php:229
+msgid "Observations"
+msgstr ""
+
+#: content/logs.php:35
+msgid "Operation"
+msgstr ""
+
+#: content/logs.php:37
+msgid "Order"
+msgstr ""
+
+#: content/logs.php:34
+msgid "Outcome"
+msgstr ""
+
+#: content/logs.php:85
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: content/information.php:170
+msgid ""
+"Paste the previously copied code in the text field \"Business Unit Uuid\"."
+msgstr ""
+
+#: content/settings.php:41
+msgid "Payment Settings"
+msgstr ""
+
+#: content/settings.php:46
+msgid "Payment type"
+msgstr ""
+
+#: includes/ajax.php:40 includes/ajax.php:91
+msgid "Permission denied"
+msgstr ""
+
+#: content/settings.php:158
+msgid "Person"
+msgstr ""
+
+#: includes/ajax.php:52
+msgid "Please configure settings first"
+msgstr ""
+
+#: wc-yabi.php:278
+msgid ""
+"Please enter the Yabi plugin configuration, as you need to enter new data "
+"for it to work correctly"
+msgstr ""
+
+#: includes/transaction.php:1498
+msgid "Please provide a valid email address."
+msgstr ""
+
+#: wc-yabi.php:121
+msgid "Please select a prefix"
+msgstr ""
+
+#: content/product.php:222
+msgid "Postcode"
+msgstr ""
+
+#: content/cancel-invoice.php:27 content/cancel-invoice.php:89
+#: content/cancel-invoice.php:118 content/dian.php:74 content/dian.php:103
+msgid "Prefix"
+msgstr ""
+
+#: content/cancel-invoice.php:88 content/dian.php:73
+msgid "Prefix ID"
+msgstr ""
+
+#: content/logs.php:82
+msgid "Previous"
+msgstr ""
+
+#: content/logs.php:42
+msgid "Recipient"
+msgstr ""
+
+#: content/product-invoice.php:144
+msgid "Resend invoice"
+msgstr ""
+
+#: content/cancel-invoice.php:87 content/dian.php:72
+msgid "Resolution Number"
+msgstr ""
+
+#: content/cancel-invoice.php:128 content/dian.php:113 content/product.php:252
+msgid "Save"
+msgstr ""
+
+#: content/product.php:254
+msgid "Save & Generate"
+msgstr ""
+
+#: content/settings.php:187
+msgid "Save Settings"
+msgstr ""
+
+#: content/product-invoice.php:286 content/product.php:71
+msgid "Saved data!. Unexpected error on invoice, try again later.!"
+msgstr ""
+
+#: content/product-invoice.php:53 content/product.php:156 includes/woo.php:49
+msgid "Second Last Name"
+msgstr ""
+
+#: content/product-invoice.php:35 content/product.php:142 includes/woo.php:38
+msgid "Second Name"
+msgstr ""
+
+#: includes/ajax.php:35 includes/ajax.php:86
+msgid "Security check failed"
+msgstr ""
+
+#: content/information.php:116
+msgid ""
+"Select \"Credit Note Prefix\" with the credit note name. Example: \"CNS-\", "
+"\"CN\""
+msgstr ""
+
+#: content/information.php:80
+msgid ""
+"Select \"Invoice Name\" with the invoice name. Example: \"SETT-\", \"SE\""
+msgstr ""
+
+#: content/cancel-invoice.php:120 content/dian.php:105
+msgid "Select a prefix"
+msgstr ""
+
+#: wc-yabi.php:109
+msgid "Select prefix"
+msgstr ""
+
+#: content/information.php:276 content/information.php:306
+msgid "Select the prefix you want to associate and click the \"Save\" button."
+msgstr ""
+
+#: content/cancel-invoice.php:114 content/dian.php:99
+msgid ""
+"Select the prefix you want to associate and click the \"Save\" button. First,"
+" click \"Check\" to load available prefixes."
+msgstr ""
+
+#: includes/woo.php:23
+msgid "Select the type of person"
+msgstr ""
+
+#: content/product-invoice.php:166
+msgid "Send"
+msgstr ""
+
+#: content/admin.php:61
+msgid "Settings"
+msgstr ""
+
+#: content/information.php:76 content/information.php:112
+#: content/information.php:166
+msgid "settings page"
+msgstr ""
+
+#: wc-yabi.php:116 content/admin.php:25 includes/ajax.php:97
+msgid "Settings saved successfully!"
+msgstr ""
+
+#: content/cancel-invoice.php:86 content/dian.php:71
+msgid "Start Date"
+msgstr ""
+
+#: wc-yabi.php:120
+msgid "Success"
+msgstr ""
+
+#: includes/transaction.php:310
+msgid "Success!. Invoice generate: "
+msgstr ""
+
+#: content/logs.php:41
+msgid "Summary"
+msgstr ""
+
+#: content/information.php:324
+msgid "Support this plugin"
+msgstr ""
+
+#: content/product-invoice-old.php:46 content/product-invoice.php:81
+#: content/product.php:193
+msgid "Telephone"
+msgstr ""
+
+#: content/information.php:71 content/information.php:107
+msgid ""
+"The fields of the invoice are the name and the consecutive number of the "
+"invoice, before the DIAN the requirement for the numbering had to be passed. "
+"Please fill in the corresponding data. Example: SETT-26."
+msgstr ""
+
+#: includes/transaction.php:1333
+msgid "The new DIAN resolutions are synchronized with Yabi.co"
+msgstr ""
+
+#: content/information.php:37
+msgid ""
+"The payment is credited and you can select the number of days of the credit, "
+"generally it is 30 days"
+msgstr ""
+
+#: content/information.php:33
+msgid "The payment is made immediately."
+msgstr ""
+
+#: content/information.php:197
+msgid "The process to generate an invoice."
+msgstr ""
+
+#: content/product-invoice.php:191 includes/ajax.php:114
+msgid "The reason is required"
+msgstr ""
+
+#: content/information.php:203
+msgid ""
+"The WooCommerce purchase must be in a completed state, in order to generate "
+"the electronic invoice. (Automatic or Manual)"
+msgstr ""
+
+#: content/information.php:44
+msgid ""
+"This option allows you to modify the default Woocommerce form to allow the "
+"custom fields that Yabi uses, such as IDs or NIT. It also displays the "
+"departments and municipalities of Colombia with their respective DIAN codes. "
+"It also generates a link so that people can generate the address as "
+"necessary for the DIAN."
+msgstr ""
+
+#: content/cancel-invoice.php:43
+msgid "To"
+msgstr ""
+
+#: content/information.php:242
+msgid "To download the invoice you have to enter the Yabi platform"
+msgstr ""
+
+#: content/information.php:146
+msgid ""
+"To get started, contact Yabi to send you the personalized Token of your "
+"account by email."
+msgstr ""
+
+#: content/settings.php:170
+msgid "Token"
+msgstr ""
+
+#: content/product-invoice-old.php:27 content/product-invoice.php:62
+#: content/product.php:163 includes/woo.php:60
+msgid "Type of document"
+msgstr ""
+
+#: includes/woo.php:99
+msgid "Type of document is a required Field!"
+msgstr ""
+
+#: content/settings.php:155
+msgid "Type of Owner"
+msgstr ""
+
+#: content/product.php:113
+msgid "Type of person"
+msgstr ""
+
+#: includes/woo.php:94
+msgid "Type of person is a required Field!"
+msgstr ""
+
+#: content/logs.php:22
+msgid "Unable to load diagnostic logs."
+msgstr ""
+
+#: content/product-invoice.php:322 content/product-invoice.php:348
+#: includes/transaction.php:55 includes/transaction.php:318
+#: includes/transaction.php:1027 includes/transaction.php:1121
+#: includes/transaction.php:1258 includes/transaction.php:1306
+#: includes/transaction.php:1337
+msgid "Unexpected error, try again later or contact support."
+msgstr ""
+
+#: wc-yabi.php:118
+msgid "Unexpected error, try again later!"
+msgstr ""
+
+#: content/product.php:93
+msgid "Unexpected error, try again later.!"
+msgstr ""
+
+#: content/dian.php:36
+msgid "Update"
+msgstr ""
+
+#: content/dian.php:20 content/information.php:254
+msgid "Update resolution in yabi.co"
+msgstr ""
+
+#: content/settings.php:176
+msgid "URL client"
+msgstr ""
+
+#: content/settings.php:103 content/settings.php:135
+msgid "View Last"
+msgstr ""
+
+#: content/information.php:222
+msgid ""
+"When displaying the order information, the Yabi module will be displayed at "
+"the bottom"
+msgstr ""
+
+#: content/information.php:150
+msgid "with your username and password."
+msgstr ""
+
+#: wc-yabi.php:148
+msgid "Yabi - Invoice Data"
+msgstr ""
+
+#. Name of the plugin
+msgid "Yabi einvoice for WooCommerce"
+msgstr ""
+
+#: content/admin.php:37
+msgid "Yabi for WooCommerce"
+msgstr ""
+
+#: content/settings.php:65
+msgid "Yes"
+msgstr ""
+
+#: content/information.php:124
+msgid ""
+"You can check the numbering by clicking the \"View Last Credit Note\" button"
+msgstr ""
+
+#: content/information.php:88
+msgid ""
+"You can check the numbering by clicking the \"View Last Invoice\" button"
+msgstr ""
+
+#: content/information.php:226
+msgid "You must select the type of person"
+msgstr ""
+
+msgid "Cash payment"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Invalid payment type."
+msgstr ""
+
+msgid "Please enter a valid number of credit days."
+msgstr ""
+
+msgid "Log retention"
+msgstr ""
+
+msgid "Never delete logs"
+msgstr ""
+
+msgid "Other number of days"
+msgstr ""
+
+msgid "Log retention days"
+msgstr ""
+
+msgid "Save retention"
+msgstr ""
+
+msgid "Diagnostic logs are never deleted automatically."
+msgstr ""
+
+msgid "Diagnostic logs are kept for up to %d days."
+msgstr ""
+
+msgid "Please enter a valid number of log retention days."
+msgstr ""
+
+msgid "Please select a valid log retention period."
+msgstr ""
+
+msgid "Log retention settings saved."
+msgstr ""
